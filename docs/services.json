@@ -1,0 +1,14 @@
+[
+  {"name":"Spotify Premium","category":"Entertainment","cost":1399,"cycle":"Monthly","days":1},
+  {"name":"Netflix","category":"Entertainment","cost":2099,"cycle":"Monthly","days":3},
+  {"name":"Figma Professional","category":"Productivity","cost":2400,"cycle":"Monthly","days":5},
+  {"name":"iCloud+","category":"Cloud storage","cost":449,"cycle":"Monthly","days":7},
+  {"name":"YouTube Premium","category":"Entertainment","cost":1699,"cycle":"Monthly","days":9},
+  {"name":"Adobe Creative Cloud","category":"Design","cost":3299,"cycle":"Monthly","days":12},
+  {"name":"Notion Plus","category":"Productivity","cost":1500,"cycle":"Monthly","days":15},
+  {"name":"Google One","category":"Cloud storage","cost":329,"cycle":"Monthly","days":18},
+  {"name":"Strava","category":"Health","cost":8999,"cycle":"Yearly","months":1},
+  {"name":"Dropbox Plus","category":"Cloud storage","cost":14900,"cycle":"Yearly","months":3},
+  {"name":"Canva Pro","category":"Design","cost":16499,"cycle":"Yearly","months":5},
+  {"name":"Headspace","category":"Health","cost":6999,"cycle":"Yearly","months":2,"paused":true}
+]
